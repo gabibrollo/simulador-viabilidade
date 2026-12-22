@@ -1,0 +1,7 @@
+anthropic==2.25.0
+httpx2==2.18.1
+numpy==2.5.5
+numpy-financial==1.1.0
+plotly==7.2.0
+python-dotenv==1.2.4
+streamlit==1.69.0
